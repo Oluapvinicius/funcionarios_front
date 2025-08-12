@@ -1,0 +1,22 @@
+[
+    {
+        "texto": "Maria Souza",
+        "descricao": "Designer",
+        "url": "./img/maria.jpg"
+    },
+    {
+        "texto": "João Silva",
+        "descricao": "DBA",
+        "url": "./img/joao.jpg"
+    },
+    {
+        "texto": "Hugo Pereira",
+        "descricao": "FrontEnd",
+        "url": "./img/hugo.jpg"
+    },
+    {
+        "texto": "Ana Maria",
+        "descricao": "BackEnd",
+        "url": "./img/ana.jpg"
+    }
+]
